@@ -169,3 +169,11 @@ Resumo (guia completo em [`docs/DEPLOY.md`](docs/DEPLOY.md)):
 - [`docs/MELHORIAS.md`](docs/MELHORIAS.md) — as melhorias de qualidade, com antes/depois
 - [`docs/DEPLOY.md`](docs/DEPLOY.md) — passo a passo de publicação
 - [`docs/MATRIZ_PERMISSOES.md`](docs/MATRIZ_PERMISSOES.md) — permissões por perfil
+
+## Links oficiais do projeto
+
+- API publicada: https://eventech-v2.onrender.com
+- Swagger: https://eventech-v2.onrender.com/docs
+- OpenAPI: https://eventech-v2.onrender.com/openapi.json
+- GitHub: https://github.com/harlysonredes-coder/EVENTECH_V2
+
